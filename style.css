@@ -9,42 +9,41 @@ body {
   color: #333;
 }
 
-/* Header */
-header {
+header{
+  padding: 20px;
   background: #75b4e7d8;
-  width: 90%;
   border-radius: 10px;
 }
 
-header .container {
+
+.container{
+  /* border: 2px solid; */
   display: flex;
-  justify-content: space-between;
   align-items: center;
-  padding: 15px 20px;
 }
 
-header .logo {
-  font-size: 1.5rem;
-  color: #007c91;
-}
-
-nav ul {
+.container-ul li{
   list-style: none;
-  display: flex;
-  gap: 20px;
-}
-
-nav a {
-  text-decoration: none;
-  color: #333;
+  font-size: 16px;
   font-weight: bold;
+  
+}
+.container-ul{
+  display: flex;
+  /* border: 2px solid; */
+  padding: 0;
+  /* justify-content: space-around; */
 }
 
+.container h1{
+   color: #007c91;
+}
 /* Intro */
 .intro {
   display: flex;
   justify-content: space-between;
   align-items: center;
+  gap: 30px;
   max-width: 1120px;
   margin: 40px auto;
   padding: 20px;
@@ -70,14 +69,23 @@ nav a {
   font-style: italic;
   margin-bottom: 15px;
   color: #555;
+  font-weight: 600;
 }
 
 .intro-image img {
-  width: 350px;
-  height: 350px;
+  width: 200px;
+  min-height: 200px;
   border-radius: 50%;
   border: 4px solid #007c91;
-  margin: 20px 60px;
+  /* margin: 20px 60px; */
+  /* margin: 0px 50px; */
+}
+
+.intro-image{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
 }
 
 
@@ -88,6 +96,7 @@ nav a {
   margin: 30px auto;
   padding: 30px;
   background: #75b4e7d8;
+  font-weight: 600;
   border-radius: 10px;
   box-shadow: 0 3px 8px rgba(0,0,0,0.05);
 }
@@ -113,6 +122,10 @@ nav a {
   box-shadow: 0 3px 8px rgba(0,0,0,0.05);
 }
 
+.car-rent{
+  color: #007c91;
+}
+
 /* Skills */
 .skills-list {
   display: flex;
@@ -120,6 +133,7 @@ nav a {
   justify-content: center;
   gap: 15px;
   list-style: none;
+  padding: 0;
 }
 
 .skills-list li {
@@ -176,6 +190,12 @@ footer {
     flex-direction: column;
     justify-content: center;
     align-items: center;
+  }
+
+  .container-ul{
+    flex-direction: column;
+    text-align: center;
+    gap: 10px;
   }
   .logo{
     text-align: center;
